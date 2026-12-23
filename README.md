@@ -1,5 +1,3 @@
-# DinoRevival
-Yeahhh
 name: Build mod
 on: [push, workflow_dispatch]
 jobs:
@@ -257,4 +255,3 @@ jobs:
         with:
           name: dinorevival-jar
           path: mdk/build/libs/*.jar
-
